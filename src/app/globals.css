@@ -1,0 +1,109 @@
+@import "tailwindcss";
+@config "../../tailwind.config.ts";
+
+/* Tema claro fixo: o site não muda com o modo escuro do sistema. */
+:root {
+  color-scheme: light;
+  --cor-fundo: #f7f2ea;
+  --cor-texto: #4a3f35;
+}
+
+/* Fontes do next/font como tokens do Tailwind.
+   --font-display segue a fonte escolhida em TITLE_FONT (src/config/site.ts), que
+   coloca uma das classes .titulo-* no <html>. "inline" faz a utilidade font-display
+   usar a variável na hora do uso, e não um valor fixo do :root. */
+@theme inline {
+  --font-sans: var(--font-corpo), system-ui, sans-serif;
+  --font-display: var(--font-titulo-atual), Georgia, serif;
+  --font-accent: var(--font-corinthia), cursive;
+}
+
+.titulo-tenor { --font-titulo-atual: var(--font-tenor); }
+/* Só funciona com a Quesha carregada no layout (uso local; ver README) */
+.titulo-quesha { --font-titulo-atual: var(--font-quesha); }
+
+@layer base {
+  html {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    font-family: var(--font-corpo), system-ui, sans-serif;
+    scroll-padding-top: 5rem;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+
+  body {
+    @apply bg-creme font-sans text-taupe antialiased;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background: #e8dccb;
+    color: #4a3f35;
+  }
+
+  :focus-visible {
+    outline: 2px solid #c9a46a;
+    outline-offset: 3px;
+  }
+}
+
+@layer utilities {
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Entrada da hero em CSS (não atrasa o LCP por depender de JS) */
+@media (prefers-reduced-motion: no-preference) {
+  .hero-in > * {
+    animation: hero-in 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  .hero-in > *:nth-child(2) { animation-delay: 0.08s; }
+  .hero-in > *:nth-child(3) { animation-delay: 0.16s; }
+  .hero-in > *:nth-child(4) { animation-delay: 0.24s; }
+}
+
+/* "v" do Conheça mais (hero): pulsa de leve */
+@media (prefers-reduced-motion: no-preference) {
+  .seta-scroll {
+    animation: seta-scroll 2s ease-in-out infinite;
+  }
+}
+
+@keyframes seta-scroll {
+  0%, 100% { opacity: 0.45; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.15); }
+}
+
+@keyframes hero-in {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Foco visível no slider de antes/depois (input invisível) */
+.ba-range:focus-visible {
+  opacity: 1;
+  outline: 2px solid #c9a46a;
+  outline-offset: -2px;
+  background: transparent;
+  appearance: none;
+}
+.ba-range:focus-visible::-webkit-slider-thumb { appearance: none; width: 0; }
+.ba-range:focus-visible::-moz-range-thumb { width: 0; border: 0; }
