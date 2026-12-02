@@ -105,11 +105,11 @@ Tudo que está marcado na página como `[PLACEHOLDER: ...]` (em dourado e itáli
 - Framer Motion com `LazyMotion` (bundle reduzido) e `MotionConfig reducedMotion="user"`. O parallax e a linha desenhada no scroll também respeitam `prefers-reduced-motion`.
 - A entrada da hero é feita em CSS, para não atrasar o LCP.
 - Tema claro fixo: `color-scheme: light` no `:root` e na meta tag; o site não muda com o modo escuro do sistema.
-- Fonte dos títulos: **Tenor Sans** (Google Fonts, OFL), via `TITLE_FONT = "tenor"` em `src/config/site.ts`. Vale para h1, h2, h3 e o logo em texto; tamanhos no mapa `FONTES`. Corpo em **Jost**. A opção `"quesha"` existe só para uso local (ver abaixo).
+- Fonte dos títulos: **Belleza** (Google Fonts, OFL), via `TITLE_FONT = "belleza"` em `src/config/site.ts`. Vale para h1, h2, h3 e o logo em texto; tamanhos no mapa `FONTES`. Corpo em **Jost**. A opção `"quesha"` existe só para uso local (ver abaixo).
 - Ornamentos de fundo: `src/components/ornaments/` (desenhos em `paths.ts`; FaceProfile, Botanical, OrganicCurves, ArcCircle, DotGrid e Monogram). Traço de 1px que se desenha uma vez ao entrar na tela, parallax de até 30px, tudo desligado com movimento reduzido. Cor e opacidade vão no `className` de cada uso. Divisores entre seções: `src/components/ui/SectionDivider.tsx`, usados em `src/app/page.tsx`.
 - Destaque: a última palavra (ou duas) de cada h1/h2 sai em **Corinthia** dourada via `<Accent>` (`src/components/ui/Accent.tsx`). No máximo um por título; nunca em h3, cards, botões, FAQ ou texto corrido.
 - Título da hero (fixo, em `src/components/Hero.tsx`): "Realçar o que já é seu, do jeito mais natural."
-- A Tenor tem maiúsculas de 0,70 do corpo (a Quesha, 0,52), por isso os tamanhos dela no mapa `FONTES` ficam em ~80% dos da Quesha, com entrelinha 0,98–1,02 e `letter-spacing` de -0,01em nos títulos grandes.
+- Belleza: minúsculas 0,45 e maiúsculas 0,66 do corpo. h1 de 40px (celular) a 72px (1920px), entrelinha 1,0 e -0,02em; h2 de 30 a 44px, entrelinha 1,05 e -0,015em; h3 de 22 a 24px. O destaque em Corinthia (minúsculas 0,26) sai a 1,55x no h1 e 1,6x nos h2, para as minúsculas das duas ficarem com altura parecida.
 
 ### Fonte Quesha (uso local)
 

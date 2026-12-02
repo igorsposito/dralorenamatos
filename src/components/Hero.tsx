@@ -60,10 +60,14 @@ export function Hero() {
         <div className="hero-in max-w-xl pt-0 pb-28 md:pt-14 xl:max-w-[min(44rem,48vw)] xl:py-32">
           <h1
             id="hero-titulo"
-            className={`font-display ${FONTE_TITULO.h1} text-taupe text-balance`}
+            className={`font-display ${FONTE_TITULO.h1} text-[#54483D] text-balance`}
           >
-            Realçar o que já é seu,
-            do jeito mais <Accent depois=".">natural</Accent>
+            {/* A partir de md: "Realçar o que já é seu," / "do jeito mais" / "natural." */}
+            Realçar o que já é seu, <br className="max-md:hidden" />
+            do jeito mais <br className="max-md:hidden" />
+            <Accent h1 depois=".">
+              natural
+            </Accent>
           </h1>
           <p className="mt-6 max-w-md text-[1.05rem] leading-relaxed text-taupe-claro md:text-lg">
             Harmonização facial e corporal, lábios, perfiloplastia e Ultraformer MPT, planejados a

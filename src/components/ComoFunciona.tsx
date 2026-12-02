@@ -60,7 +60,7 @@ export function ComoFunciona() {
               <span className="absolute top-0 -left-20 flex h-16 w-16 items-center justify-center font-display text-[3.3rem] leading-none text-dourado-escuro md:static md:mb-8 md:flex md:h-24 md:w-auto md:justify-start md:text-[6rem]">
                 0{i + 1}
               </span>
-              <h3 className={`font-display ${FONTE_TITULO.h3} text-[1.75rem] text-taupe md:text-[2rem]`}>
+              <h3 className={`font-display ${FONTE_TITULO.h3} text-[1.375rem] text-taupe md:text-[1.5rem]`}>
                 {e.titulo}
               </h3>
               <p className="mt-4 max-w-sm text-[1.0625rem] leading-[1.7] text-taupe-claro md:text-lg">

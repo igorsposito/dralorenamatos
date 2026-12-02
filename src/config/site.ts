@@ -57,16 +57,16 @@ export const ANO_COPYRIGHT = 2026;
 /* Fonte dos títulos                                                         */
 /* ------------------------------------------------------------------------- */
 
-export type TitleFont = "tenor" | "quesha";
+export type TitleFont = "belleza" | "quesha";
 
 /**
  * Fonte de TODOS os títulos (h1, h2, h3) e do logo em texto. O corpo segue em Jost
  * e as palavras em destaque seguem em Corinthia (ver <Accent>).
  * Troque o valor e rode de novo (npm run dev atualiza na hora).
- * "tenor": Tenor Sans (Google Fonts, OFL), padrão do site publicado.
+ * "belleza": Belleza (Google Fonts, OFL), padrão do site publicado.
  * "quesha": só para uso local; o arquivo não vai para o Git (ver README).
  */
-export const TITLE_FONT: TitleFont = "tenor";
+export const TITLE_FONT: TitleFont = "belleza";
 
 type FontePreset = {
   /** Classe no <html> que aponta --font-display para a fonte (ver globals.css). */
@@ -87,6 +87,8 @@ type FontePreset = {
    * do título; só hastes e letras altas da manuscrita passam do resto.
    */
   acento: string;
+  /** Mesmo ajuste, só para o h1 da hero. */
+  acentoH1: string;
 };
 
 /**
@@ -105,18 +107,22 @@ export const FONTES: Record<TitleFont, FontePreset> = {
     h3: "leading-[0.92]",
     logo: "text-[2.1rem] tracking-[0.03em] md:text-[2.5rem]",
     acento: "text-[1.15em]",
+    acentoH1: "text-[1.15em]",
   },
-  tenor: {
-    html: "titulo-tenor",
-    // Maiúsculas 0,70 do corpo (Quesha 0,52): ~80% do tamanho da Quesha mantém a
-    // proporção. 37px no celular, 64px em 1280px, 83px em 1920px.
-    h1: "text-[clamp(2.2rem,1.6rem+3vw,5.2rem)] leading-[0.98] tracking-[-0.01em]",
-    h2: "text-[1.85rem] leading-[1.02] tracking-[-0.01em] md:text-[2.45rem] lg:text-[2.8rem]",
-    cta: "text-[1.95rem] leading-[1.02] tracking-[-0.01em] md:text-[2.95rem]",
-    h3: "leading-[1.1]",
-    logo: "text-[1.7rem] tracking-[0.01em] md:text-[2rem]",
-    // Corinthia na mesma altura em pixels de antes (título menor, fator maior)
-    acento: "text-[1.45em]",
+  belleza: {
+    html: "titulo-belleza",
+    // Minúsculas 0,45 e maiúsculas 0,66 do corpo; mais estreita que a Tenor.
+    // 40px no celular, ~66px em 1440px, 72px no máximo (a partir de ~1680px).
+    h1: "text-[clamp(2.5rem,1.9rem+2.48vw,4.5rem)] leading-[1] tracking-[-0.02em]",
+    // 30px no celular, 38px no tablet, 44px no desktop
+    h2: "text-[1.875rem] leading-[1.05] tracking-[-0.015em] md:text-[2.4rem] lg:text-[2.75rem]",
+    cta: "text-[2rem] leading-[1.05] tracking-[-0.015em] md:text-[2.875rem]",
+    h3: "leading-[1.1] tracking-[-0.01em]",
+    // 20px no celular, 25px no desktop; monograma ≈ 1,6x as maiúsculas (Header.tsx)
+    logo: "text-[1.25rem] tracking-[-0.01em] md:text-[1.5625rem]",
+    // Corinthia com minúsculas 0,26: ~1,6x deixa as minúsculas dela perto das da Belleza
+    acento: "text-[1.6em]",
+    acentoH1: "text-[1.55em]",
   },
 };
 

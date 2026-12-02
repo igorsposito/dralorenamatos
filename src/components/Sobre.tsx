@@ -36,7 +36,7 @@ export function Sobre() {
         <div className="lg:col-span-6 lg:col-start-7">
           <Reveal>
             <SectionTitle id="sobre-titulo">
-              Prazer, eu sou a <Accent depois=".">Lorena</Accent>
+              Prazer, eu sou a <Accent depois="." espaco="ml-[0.16em]">Lorena</Accent>
             </SectionTitle>
           </Reveal>
           <Reveal delay={0.1} className="mt-8 space-y-5 text-[1.05rem] leading-relaxed text-taupe-claro">

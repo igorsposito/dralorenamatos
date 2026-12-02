@@ -92,7 +92,7 @@ export function Resultados() {
                 />
               }
             />
-            <h3 className={`mt-6 font-display ${FONTE_TITULO.h3} text-2xl text-taupe md:text-[1.75rem]`}>
+            <h3 className={`mt-6 font-display ${FONTE_TITULO.h3} text-[1.25rem] text-taupe md:text-[1.375rem]`}>
               <MaybePh text={c.titulo} />
             </h3>
             <p className="mt-2 text-sm text-taupe-claro">

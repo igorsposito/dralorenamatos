@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Corinthia, Jost, Tenor_Sans } from "next/font/google";
+import { Belleza, Corinthia, Jost } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { MotionProvider } from "@/components/ui/MotionProvider";
 import { ESPECIALIDADE, FONTE_TITULO, NOME, SITE_URL } from "@/config/site";
@@ -13,8 +13,8 @@ const corpo = Jost({
 });
 
 /* Fonte dos títulos (TITLE_FONT, src/config/site.ts) */
-const tenor = Tenor_Sans({
-  variable: "--font-tenor",
+const belleza = Belleza({
+  variable: "--font-belleza",
   subsets: ["latin"],
   weight: "400",
   display: "swap",
@@ -83,7 +83,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="pt-BR"
-      className={`${corpo.variable} ${tenor.variable} ${destaque.variable} ${FONTE_TITULO.html} bg-creme`}
+      className={`${corpo.variable} ${belleza.variable} ${destaque.variable} ${FONTE_TITULO.html} bg-creme`}
       style={{ colorScheme: "light" }}
     >
       <body>

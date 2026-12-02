@@ -18,7 +18,7 @@
   --font-accent: var(--font-corinthia), cursive;
 }
 
-.titulo-tenor { --font-titulo-atual: var(--font-tenor); }
+.titulo-belleza { --font-titulo-atual: var(--font-belleza); }
 /* Só funciona com a Quesha carregada no layout (uso local; ver README) */
 .titulo-quesha { --font-titulo-atual: var(--font-quesha); }
 

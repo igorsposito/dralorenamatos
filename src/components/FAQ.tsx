@@ -51,7 +51,7 @@ function Item({ pergunta, resposta, link, open, onToggle }: {
           onClick={onToggle}
           className="group flex w-full items-center justify-between gap-6 py-6 text-left md:py-7"
         >
-          <span className={`font-display ${FONTE_TITULO.h3} text-[1.4rem] text-taupe md:text-[1.65rem]`}>
+          <span className={`font-display ${FONTE_TITULO.h3} text-[1.2rem] text-taupe md:text-[1.375rem]`}>
             {pergunta}
           </span>
           <span aria-hidden className="relative block size-5 shrink-0 text-dourado-escuro">

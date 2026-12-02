@@ -53,7 +53,7 @@ export function Ultraformer() {
               <SectionTitle id="ultraformer-titulo">
                 Ultraformer MPT, ultrassom <Accent>microfocado</Accent>
               </SectionTitle>
-              <p className="mt-6 font-display text-2xl leading-snug text-taupe md:text-[1.7rem]">
+              <p className="mt-6 font-display text-[1.25rem] leading-snug tracking-[-0.015em] text-taupe md:text-[1.375rem]">
                 Tecnologia para firmeza e contorno, sem cortes.
               </p>
             </Reveal>
@@ -75,7 +75,7 @@ export function Ultraformer() {
                 <Reveal as="li" key={p.titulo} delay={0.08 * i} className="grid grid-cols-[3rem_1fr] gap-4 border-b border-taupe/15 py-7">
                   <span className="font-display text-xl text-dourado-escuro">0{i + 1}</span>
                   <div>
-                    <h3 className={`font-display ${FONTE_TITULO.h3} text-2xl text-taupe`}>{p.titulo}</h3>
+                    <h3 className={`font-display ${FONTE_TITULO.h3} text-[1.25rem] text-taupe md:text-[1.375rem]`}>{p.titulo}</h3>
                     <p className="mt-2 leading-relaxed text-taupe-claro">{p.texto}</p>
                   </div>
                 </Reveal>

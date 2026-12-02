@@ -12,7 +12,7 @@ function CardTexto({ p, large = false }: { p: Procedimento; large?: boolean }) {
   return (
     <div className="mt-6">
       <h3
-        className={`font-display ${FONTE_TITULO.h3} text-taupe ${large ? "text-3xl md:text-[2.4rem]" : "text-2xl md:text-[1.75rem]"}`}
+        className={`font-display ${FONTE_TITULO.h3} text-taupe ${large ? "text-[1.375rem] md:text-[1.5rem]" : "text-[1.25rem] md:text-[1.375rem]"}`}
       >
         {p.titulo}
       </h3>
