@@ -32,7 +32,7 @@ npm start
 2. Em https://vercel.com, clique em **Add New → Project** e importe o repositório.
 3. A Vercel detecta o Next.js sozinha. Clique em **Deploy**.
 4. Depois do primeiro deploy, abra o projeto na Vercel → aba **Analytics** → **Enable**. O componente `<Analytics />` já está no `src/app/layout.tsx`.
-5. (Opcional) Em **Settings → Domains**, conecte o domínio próprio e atualize `SITE_URL` em `src/config/site.ts` (é usado no Open Graph, no sitemap e no robots).
+5. (Opcional) Em **Settings → Domains**, conecte o domínio próprio e cadastre em **Settings → Environment Variables** a variável `NEXT_PUBLIC_SITE_URL` (ex.: `https://dralorenamatos.com.br`) e faça um novo deploy. Sem ela, o site usa sozinho a URL de produção da Vercel (`VERCEL_PROJECT_PRODUCTION_URL`) no Open Graph, no sitemap, no robots e no link canônico.
 
 > Rodando localmente, o console mostra um 404 para `/_vercel/insights/script.js`. É esperado: esse script só existe na Vercel.
 
@@ -94,7 +94,7 @@ Tudo que está marcado na página como `[PLACEHOLDER: ...]` (em dourado e itáli
 
 **Confirmar com a cliente**
 - [ ] Endereço completo e posição do pino no mapa (`ENDERECO`, `MAPA_EMBED` e `MAPA_LINK` em `site.ts`)
-- [ ] Domínio definitivo (`SITE_URL` em `site.ts`)
+- [ ] Domínio definitivo (`NEXT_PUBLIC_SITE_URL` na Vercel)
 - [ ] Textos dos procedimentos e do FAQ (revisão técnica da Dra.)
 
 ---

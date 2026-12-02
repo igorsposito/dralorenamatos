@@ -11,8 +11,16 @@ export const MENSAGEM_PADRAO =
 export const INSTAGRAM_URL = "https://www.instagram.com/dra.lorenamatos_/";
 export const INSTAGRAM_HANDLE = "@dra.lorenamatos_";
 
-/** URL pública do site (usada em metadata, sitemap e robots). */
-export const SITE_URL = "https://dralorenamatos.com.br";
+/**
+ * URL pública do site (metadata, sitemap, robots e dados estruturados).
+ * Com domínio próprio: cadastre NEXT_PUBLIC_SITE_URL na Vercel (ex.: https://dralorenamatos.com.br).
+ * Sem ela, usa a URL de produção da Vercel; fora da Vercel, o localhost.
+ */
+export const SITE_URL =
+  process.env.NEXT_PUBLIC_SITE_URL ??
+  (process.env.VERCEL_PROJECT_PRODUCTION_URL
+    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+    : "http://localhost:3000");
 
 export const NOME = "Dra. Lorena Matos";
 export const NOME_CURTO = "Lorena Matos";
@@ -118,8 +126,8 @@ export const FONTES: Record<TitleFont, FontePreset> = {
     h2: "text-[1.875rem] leading-[1.05] tracking-[-0.015em] md:text-[2.4rem] lg:text-[2.75rem]",
     cta: "text-[2rem] leading-[1.05] tracking-[-0.015em] md:text-[2.875rem]",
     h3: "leading-[1.1] tracking-[-0.01em]",
-    // 20px no celular, 25px no desktop; monograma ≈ 1,6x as maiúsculas (Header.tsx)
-    logo: "text-[1.25rem] tracking-[-0.01em] md:text-[1.5625rem]",
+    // 22px no celular, 28px no desktop; monograma de 36px / 48px (Header.tsx)
+    logo: "text-[1.375rem] tracking-[-0.01em] md:text-[1.75rem]",
     // Corinthia com minúsculas 0,26: ~1,6x deixa as minúsculas dela perto das da Belleza
     acento: "text-[1.6em]",
     acentoH1: "text-[1.55em]",

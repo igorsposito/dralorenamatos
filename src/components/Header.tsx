@@ -55,7 +55,7 @@ export function Header() {
             alt=""
             width={37}
             height={40}
-            className="h-[21px] w-auto md:h-[27px]"
+            className="h-9 w-auto md:h-12"
           />
           {NOME_CURTO}
         </a>
